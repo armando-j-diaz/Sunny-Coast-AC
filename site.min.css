@@ -468,6 +468,21 @@ body:has(main .bg-w,main .bg-d) :is(.ck18-sec,.big-stats){background:#fff!import
 .team-promise{margin:1.25rem 0 0;padding-top:1rem;border-top:1px solid #d3dee8;color:var(--navy);line-height:1.5;text-align:left}
 .team-promise strong{display:block;margin-bottom:.25rem}
 
+/* miami-ac-report 2026-11-25 */
+.rpt-key{border-left:4px solid var(--navy,#0d3b66);background:#f3f7fb;padding:.9rem 1.1rem;margin:1.2rem 0 1.6rem;border-radius:4px}
+.rpt-key ul{margin:.3rem 0 0;padding-left:1.2rem}.rpt-key li{margin:.35rem 0}.rpt-key-h{margin:0}
+.rpt-fig{margin:1rem 0 1.4rem}
+.rpt-chart{list-style:none;margin:0;padding:0}.rpt-chart li{display:grid;grid-template-columns:240px 1fr;gap:.2rem .8rem;align-items:center;margin:.35rem 0;padding:0}
+.rpt-l{font-weight:600;font-size:.9rem;text-align:right}.rpt-t{display:flex;align-items:center;gap:.5rem}
+.rpt-f{display:block;height:18px;border-radius:3px;background:#9db7d3}.rpt-f--top{background:#0d3b66}.rpt-t b{font-size:.9rem;white-space:nowrap}
+.rpt-scroll{overflow-x:auto;margin:.6rem 0 1rem}.rpt-table{border-collapse:collapse;width:100%;font-size:.95rem}
+.rpt-table th,.rpt-table td{padding:.45rem .6rem;border-bottom:1px solid #dde3ea;text-align:left;vertical-align:top}
+.rpt-table thead th{background:#f3f7fb;font-weight:700}
+.rpt-why{background:#f6f6f4;border-left:3px solid #c9d3cf;padding:.6rem .9rem;margin:.9rem 0;font-size:.95rem}.rpt-small,.rpt-fig figcaption{font-size:.85rem;color:#4a5563}.rpt-cite{background:#f6f6f4;padding:.7rem .9rem;border-radius:4px;font-size:.92rem}
+.rpt-box{border:1px solid #dde3ea;border-left:4px solid var(--navy,#0d3b66);border-radius:4px;padding:.9rem 1.1rem;margin:1.2rem 0 .4rem;background:#fff}
+.rpt-box h3{margin:0 0 .4rem;font-size:1.05rem}.rpt-box ul{margin:.2rem 0 .5rem;padding-left:1.2rem}.rpt-box p{margin:.3rem 0}
+@media (max-width:600px){.rpt-chart li{grid-template-columns:1fr;margin:.6rem 0}.rpt-l{text-align:left}.rpt-t b{font-size:.95rem}}
+
 /* van 2026-11-25 */
 .team-van{margin:0 auto 1.25rem;max-width:520px}
 .team-van img{display:block;width:100%;height:auto}

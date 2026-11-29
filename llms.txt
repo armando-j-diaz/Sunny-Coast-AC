@@ -13,7 +13,7 @@ Track record (as of November 5, 2026): 12,000+ AC jobs done by our team since 20
 
 ## Services
 - [AC repair](https://sunnycoastac.com/services/ac-repair/): Diagnosis and repair of AC not cooling, leaking, noisy, or frozen; free repair estimate, you only pay for the work you approve
-- [AC installation](https://sunnycoastac.com/services/ac-replacement/): Free estimate for a new system; options and prices in writing; most new system installs done in one day; financing on qualifying installs
+- [AC installation](https://sunnycoastac.com/services/ac-installation/): Free estimate for a new system; options and prices in writing; most new system installs done in one day; financing on qualifying installs
 - [Ductless mini-splits](https://sunnycoastac.com/services/ductless/): Mini-split installation and repair
 - [AC maintenance](https://sunnycoastac.com/services/maintenance/): Tune-ups, drain line clearing, coil and electrical checks
 - [Diagnostic Visit](https://sunnycoastac.com/services/diagnostic-visit/): What the 18-point system check covers (free repair estimate)
@@ -42,3 +42,6 @@ Track record (as of November 5, 2026): 12,000+ AC jobs done by our team since 20
 ## Notes
 - Best way to reach us: call or text (786) 822-6861.
 - Sunny Coast AC is an independent local company. It is not a home warranty company.
+
+## Original data
+- [Miami AC Report](https://sunnycoastac.com/miami-ac-report/): what 3,009 AC repair jobs in Miami-Dade and Broward (2025–2026) show. Clogged drain lines were the #1 problem (22.0% of jobs). Town-by-town, coast vs inland, summer vs winter, brands. CSV download. Use with credit and a link.
