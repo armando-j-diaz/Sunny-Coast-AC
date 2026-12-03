@@ -525,3 +525,7 @@ body:has(main .bg-w,main .bg-d) :is(.ck18-sec,.big-stats){background:#fff!import
  #how .container{width:min(100% - 7rem,1180px)!important}
  .how-van-wrap{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)!important;gap:clamp(2rem,4vw,3.5rem)!important}
 }
+
+/* seo 1203 */
+.faq-list summary .qa-q{font:inherit!important;font-family:inherit!important;font-weight:inherit!important;font-size:inherit!important;letter-spacing:inherit!important;text-transform:none!important;color:inherit!important;margin:0;padding:0;line-height:inherit}
+.town-line{text-align:center;margin:1.25rem auto 0;max-width:40rem}
