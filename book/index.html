@@ -340,7 +340,7 @@
 
     <section class="section book-form-section" id="book-form" aria-labelledby="form-heading">
       <div class="container narrow">
-        <div class="book-online-card">
+        <div class="book-online-card" id="book-online">
           <h2 class="form-title">Pick a time online</h2>
           <p class="form-lede">See open times and book your visit now.</p>
           <a class="btn btn-primary btn-lg btn-block" href="https://book.housecallpro.com/book/Sunny-Coast-AC/7ded0123547b443a8700ed0e6487db37?v2=true" data-book-online>Book Online</a>
@@ -551,5 +551,25 @@
   </footer>
 
   <script src="/main.js?v=a418abba" defer></script>
+  <script>
+    (() => {
+      if (location.hash !== "#book-online") return;
+      const card = document.getElementById("book-online");
+      const hero = document.querySelector(".vsl-hero");
+      const input = new AbortController();
+      const observer = new ResizeObserver(() => {
+        if (location.hash === "#book-online") {
+          card.scrollIntoView({ block: "start", behavior: "instant" });
+        }
+      });
+      observer.observe(hero);
+      for (const event of ["pointerdown", "touchstart", "wheel", "keydown", "hashchange"]) {
+        window.addEventListener(event, () => {
+          observer.disconnect();
+          input.abort();
+        }, { capture: true, passive: true, signal: input.signal });
+      }
+    })();
+  </script>
 </body>
 </html>
