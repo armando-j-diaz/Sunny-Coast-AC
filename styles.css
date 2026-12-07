@@ -3558,3 +3558,14 @@ html.book-modal-open body {
 .rpt-box{border:1px solid #dde3ea;border-left:4px solid var(--navy,#0d3b66);border-radius:4px;padding:.9rem 1.1rem;margin:1.2rem 0 .4rem;background:#fff}
 .rpt-box h3{margin:0 0 .4rem;font-size:1.05rem}.rpt-box ul{margin:.2rem 0 .5rem;padding-left:1.2rem}.rpt-box p{margin:.3rem 0}
 @media (max-width:600px){.rpt-chart li{grid-template-columns:1fr;margin:.6rem 0}.rpt-l{text-align:left}.rpt-t b{font-size:.95rem}}
+
+/* 2026-12-06 phone trust bar: two chips only (trustbar_1206.py) */
+.trust-mobile{display:none!important}
+@media (max-width:899px){
+ .trust-bar--chips .trust-list:not(.trust-mobile){display:none!important}
+ .trust-bar--chips .trust-mobile{display:flex!important;flex-wrap:nowrap!important;justify-content:center!important;width:auto!important;gap:.4rem!important;padding:0 .75rem;margin:0 auto;font-size:.8rem;animation:none!important}
+ .trust-bar--chips .container{overflow:visible}
+ .trust-mobile li{border:1px solid #d3dee8;padding:.3rem .55rem;white-space:nowrap;display:inline-flex;align-items:center;gap:.3rem}
+ .trust-bar--chips .trust-mobile .tm-star{color:#f5b301!important}
+}
+@media (max-width:359px){.trust-bar--chips .trust-mobile{font-size:.72rem;gap:.3rem!important}}
