@@ -3540,6 +3540,9 @@ html.book-modal-open body {
 .review-card--more .review-body{flex:0}
 .review-rating--static{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;margin:0 auto;cursor:default}
 .review-rating--static .rr-num{font-weight:800;font-size:1.3rem;color:#0e1a28}
+.section.bg-d .review-rating--static .rr-num{color:#fff!important}
+.section.rev-car .review-card .review-avatar{color:#fff!important}
+.section.rev-car .review-card p.review-stars,.section.rev-car .review-rating--static .review-stars{color:#f5b301!important}
 .review-rating--static .review-stars{font-size:1.25rem}
 .section.rev-tight{padding-top:.5rem}
 .section:has(+ .rev-tight){padding-bottom:1.5rem}
@@ -3556,6 +3559,9 @@ html.book-modal-open body {
  .photo-hint{display:block}
 }
 @media (min-width:700px){.photo-car .review-track{justify-content:center}}
+/* 2026-12-06 town page "What do you need?" links (bofu_pages TOWN_SPLIT) */
+.need-links{padding-top:1.25rem;padding-bottom:.5rem}
+.need-links .need-h{font-family:var(--font-hero);font-weight:800;font-size:var(--text-lg);color:#0e1a28;text-align:center;margin:0 0 .6rem}
 
 /* miami-ac-report 2026-11-25 */
 .rpt-key{border-left:4px solid var(--navy,#0d3b66);background:#f3f7fb;padding:.9rem 1.1rem;margin:1.2rem 0 1.6rem;border-radius:4px}
