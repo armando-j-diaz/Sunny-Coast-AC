@@ -242,6 +242,8 @@
 .section.cta-mid .plan-callout{margin-top:0}
 .section:has(+ .cta-mid){padding-bottom:1.25rem}
 .cta-mid .plan-callout-h{color:#0e1a28!important}
+.section.town-reviews.rev-tight{padding-top:.5rem}
+.section:has(+ .rev-tight){padding-bottom:1.5rem}
 
 /* style E 2026-11-12 */
 :root{--font-display:var(--font-hero)}

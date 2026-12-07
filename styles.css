@@ -3534,6 +3534,8 @@ html.book-modal-open body {
 .section.cta-mid .plan-callout{margin-top:0}
 .section:has(+ .cta-mid){padding-bottom:1.25rem}
 .cta-mid .plan-callout-h{color:#0e1a28!important}
+.section.town-reviews.rev-tight{padding-top:.5rem}
+.section:has(+ .rev-tight){padding-bottom:1.5rem}
 
 /* miami-ac-report 2026-11-25 */
 .rpt-key{border-left:4px solid var(--navy,#0d3b66);background:#f3f7fb;padding:.9rem 1.1rem;margin:1.2rem 0 1.6rem;border-radius:4px}
