@@ -3527,6 +3527,13 @@ html.book-modal-open body {
 .fpl-proof img{display:block;width:100%;height:auto;border:1px solid #d6dde6;border-radius:12px;background:#fff}
 .fpl-proof figcaption{font-size:.85rem;opacity:.8;margin-top:.5rem}
 .fpl-links{font-size:.95rem}
+/* 2026-12-06 bofu pages: red border = problem photo, green = clean/fixed */
+.town-photo.ph-problem img{box-shadow:0 0 0 4px #c62828}
+.town-photo.ph-fixed img{box-shadow:0 0 0 4px #2e7d32}
+.section.cta-mid{padding-top:0;padding-bottom:2.25rem}
+.section.cta-mid .plan-callout{margin-top:0}
+.section:has(+ .cta-mid){padding-bottom:1.25rem}
+.cta-mid .plan-callout-h{color:#0e1a28!important}
 
 /* miami-ac-report 2026-11-25 */
 .rpt-key{border-left:4px solid var(--navy,#0d3b66);background:#f3f7fb;padding:.9rem 1.1rem;margin:1.2rem 0 1.6rem;border-radius:4px}
