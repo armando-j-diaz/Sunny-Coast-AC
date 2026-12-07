@@ -3543,6 +3543,19 @@ html.book-modal-open body {
 .review-rating--static .review-stars{font-size:1.25rem}
 .section.rev-tight{padding-top:.5rem}
 .section:has(+ .rev-tight){padding-bottom:1.5rem}
+/* 2026-12-06 job-photo carousel on bofu pages (smaller photos, arrows + swipe on phones) */
+.photo-car{position:relative;margin:1.25rem auto .5rem}
+.photo-car .review-viewport{overflow:hidden}
+.photo-car .review-track{display:flex;gap:1rem;transition:transform .45s cubic-bezier(.22,1,.36,1)}
+.photo-car .town-photo{flex:0 0 calc((100% - 2rem)/3);max-width:260px;margin:0}
+.photo-car .review-arrow{top:40%}
+.photo-hint{display:none;margin:.35rem 0 0;text-align:center;font-weight:800;font-size:.85rem;color:#0e1a28}
+@media (max-width:699px){
+ .photo-car{max-width:290px;padding:0 2.6rem}
+ .photo-car .town-photo{flex:0 0 100%;max-width:none}
+ .photo-hint{display:block}
+}
+@media (min-width:700px){.photo-car .review-track{justify-content:center}}
 
 /* miami-ac-report 2026-11-25 */
 .rpt-key{border-left:4px solid var(--navy,#0d3b66);background:#f3f7fb;padding:.9rem 1.1rem;margin:1.2rem 0 1.6rem;border-radius:4px}
