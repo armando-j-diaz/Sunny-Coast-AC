@@ -270,6 +270,8 @@
 /* 2026-12-06 town page "What do you need?" links (bofu_pages TOWN_SPLIT) */
 .need-links{padding-top:1.25rem;padding-bottom:.5rem}
 .need-links .need-h{font-family:var(--font-hero);font-weight:800;font-size:var(--text-lg);color:#0e1a28;text-align:center;margin:0 0 .6rem}
+/* 2026-12-07 bofu: tighter gap above the first content section (after trust bar / stats / 18-point line) */
+.section.bofu-first{padding-top:1.75rem}
 
 /* style E 2026-11-12 */
 :root{--font-display:var(--font-hero)}
