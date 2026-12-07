@@ -717,13 +717,12 @@
       function render() {
         if (index > maxIndex()) index = maxIndex();
         track.style.transform = "translate3d(" + -index * stride() + "px, 0, 0)";
+        if (prevBtn) prevBtn.hidden = index <= 0;
+        if (nextBtn) nextBtn.hidden = index >= maxIndex();
       }
 
       function go(delta) {
-        var max = maxIndex();
-        index += delta;
-        if (index > max) index = 0;
-        if (index < 0) index = max;
+        index = Math.max(0, Math.min(maxIndex(), index + delta));
         render();
       }
 

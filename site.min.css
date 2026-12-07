@@ -244,6 +244,19 @@
 .cta-mid .plan-callout-h{color:#0e1a28!important}
 .section.town-reviews.rev-tight{padding-top:.5rem}
 .section:has(+ .rev-tight){padding-bottom:1.5rem}
+/* 2026-12-06 review carousels (reviews_1206.py) */
+.rev-car .review-carousel{max-width:72rem;margin:1rem auto 0}
+.rev-car .review-viewport{overflow:hidden}
+.rev-car .review-track{gap:1rem;align-items:flex-start}
+.rev-car .review-card{flex:0 0 calc((100% - 2rem)/3);margin:0}
+@media (max-width:999px){.rev-car .review-card{flex:0 0 calc((100% - 1rem)/2)}}
+.rev-car .review-carousel{padding:0 3rem}
+.rev-car .review-arrow{border:1px solid rgba(13,59,102,.18);top:50%}
+.rev-car .review-body{font-size:var(--text-base)}
+.review-arrow[hidden]{display:none}
+.review-card--more{justify-content:center;align-items:center;text-align:center;gap:.6rem}
+.review-card--more .review-body{flex:0}
+@media (max-width:699px){.rev-car .review-carousel{padding:0 2.4rem}.rev-car .review-card{flex:0 0 100%}}
 
 /* style E 2026-11-12 */
 :root{--font-display:var(--font-hero)}
