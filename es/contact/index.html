@@ -200,7 +200,7 @@
           <span class="nav-phone-icon" aria-hidden="true"></span>
           (786) 822-6861
         </a>
-        <a class="btn btn-outline-light header-text-btn" href="/es/book/#book-form">Agende su visita</a>
+        <a class="btn btn-outline-light header-text-btn" href="https://book.housecallpro.com/book/Sunny-Coast-AC/7ded0123547b443a8700ed0e6487db37?v2=true" data-book-online target="_blank" rel="noopener">Agendar online</a>
       </div>
       <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-drawer" aria-label="Abrir menú">
         <span class="nav-toggle-bars" aria-hidden="true"></span>
@@ -245,7 +245,7 @@
           <li><a href="/es/reviews/">Reseñas</a></li>
           <li><a href="/es/about/#contact">Contacto</a></li>
           <li><a href="https://book.housecallpro.com/book/Sunny-Coast-AC/7ded0123547b443a8700ed0e6487db37?v2=true" data-book-online>Agende online</a></li>
-          <li><a href="/es/book/#book-form">Pida que le llamemos</a></li>
+          <li><a href="https://book.housecallpro.com/book/Sunny-Coast-AC/7ded0123547b443a8700ed0e6487db37?v2=true" data-book-online target="_blank" rel="noopener">Agendar online</a></li>
           <li><a href="/es/warranty/">Garantía</a></li>
           <li><a href="/legal/">Privacidad y términos</a></li>
         </ul>
@@ -272,10 +272,27 @@
     </div>
   </footer>
   <div class="mobile-cta" role="region" aria-label="Contacto rápido">
-    <a class="btn btn-primary" data-tel href="tel:+17868226861">Llamar</a>
-    <a class="btn btn-outline" data-sms href="sms:+17868226861">Texto</a>
+    <a class="btn btn-primary mc-call" data-tel href="tel:+17868226861">Llamar</a><a class="btn btn-primary mc-text" href="sms:+17868226861">Enviar texto</a>
+    <a class="btn btn-outline" href="https://book.housecallpro.com/book/Sunny-Coast-AC/7ded0123547b443a8700ed0e6487db37?v2=true" data-book-online target="_blank" rel="noopener">Agendar online</a>
   </div>
   <script src="/main.js?v=a418abba" defer></script>
 <script>/* es-form */(function(){var M={"Phone, first name, last name, and email are required.": "El teléfono, el nombre, el apellido y el correo electrónico son obligatorios.", "Please check the contact agreement box to continue.": "Marque la casilla de aceptación de contacto para continuar.", "Please choose new unit or repair to continue.": "Escoja unidad nueva o reparación para continuar.", "Sending your request…": "Enviando su solicitud…", "Thank you. We received your request and will call to discuss the next step.": "Gracias. Recibimos su solicitud y le llamaremos para hablar del próximo paso.", "Something went wrong. Please call us so we can help with your request.": "Algo salió mal. Por favor llámenos para ayudarle con su solicitud.", "Play video": "Reproducir video", "Free repair estimate. You only pay for the work you approve.": "Presupuesto de reparación gratis. Solo paga por el trabajo que usted apruebe.", "New systems start with a free estimate.": "Los aires nuevos empiezan con un presupuesto gratis."};function fix(el){var t=(el.textContent||"").trim();if(M[t])el.textContent=M[t];}function watch(el){if(!el)return;fix(el);new MutationObserver(function(){fix(el);}).observe(el,{childList:true,characterData:true,subtree:true});}document.addEventListener("DOMContentLoaded",function(){["book-status","form-status"].forEach(function(id){watch(document.getElementById(id));});document.querySelectorAll(".service-choice-detail,.hero-video-btn span,.vsl-play span").forEach(watch);});})();</script>
+<script>(function(){var el=document.querySelector('[data-open-status]');if(!window.Intl)return;var es=el?el.getAttribute('data-lang')==='es':(document.documentElement.lang||'').indexOf('es')===0;
+var H={Mon:[7,21],Tue:[7,21],Wed:[7,21],Thu:[7,21],Fri:[7,21],Sat:[7,19],Sun:null},D=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+var EN={Sun:'Sunday',Mon:'Monday',Tue:'Tuesday',Wed:'Wednesday',Thu:'Thursday',Fri:'Friday',Sat:'Saturday'},ES={Sun:'el domingo',Mon:'el lunes',Tue:'el martes',Wed:'el miércoles',Thu:'el jueves',Fri:'el viernes',Sat:'el sábado'};
+var HN=es?{'12-24':'Nochebuena','12-25':'Navidad','12-31':'Fin de Año'}:{'12-24':'Christmas Eve','12-25':'Christmas Day','12-31':'New Year’s Eve'};
+function hol(M,d,w){return HN[M+'-'+d]||((M===11&&w===4&&d>=22&&d<=28)?(es?'Acción de Gracias':'Thanksgiving'):null)}
+function fm(h){return (h%12||12)+(h<12?' AM':' PM')}
+function up(){var o={};try{new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',hourCycle:'h23',timeZoneName:'short'}).formatToParts(new Date()).forEach(function(p){o[p.type]=p.value})}catch(e){return}
+var y=+o.year,mo=+o.month,da=+o.day,t=(+o.hour%24)+(+o.minute)/60,z=o.timeZoneName||'ET';
+function day(k){var x=new Date(Date.UTC(y,mo-1,da+k)),w=x.getUTCDay(),n=hol(x.getUTCMonth()+1,x.getUTCDate(),w);return {wd:D[w],hol:n,hrs:n?null:H[D[w]]}}
+var td=day(0),r=td.hrs,open=!!(r&&t>=r[0]&&t<r[1]),x;
+if(open){x=es?'Abierto ahora · hasta las '+fm(r[1])+' '+z:'Open now · until '+fm(r[1])+' '+z}
+else{var k=0,nx=td;if(!(r&&t<r[0])){for(k=1;k<15;k++){nx=day(k);if(nx.hrs)break}}
+var w=k===0?(es?'hoy':'today'):k===1?(es?'mañana':'tomorrow'):(es?ES[nx.wd]:EN[nx.wd]);
+var c=td.hol?(es?'Cerrado por '+td.hol:'Closed for '+td.hol):(es?'Cerrado':'Closed');
+x=es?c+' · abrimos '+w+' a las '+fm(nx.hrs[0])+' '+z:c+' · opens '+w+' at '+fm(nx.hrs[0])+' '+z}
+var cc=document.querySelector('[data-closed-cta]');if(cc)cc.hidden=open;document.documentElement.classList.toggle('sc-closed',!open);if(el){el.className='open-status '+(open?'is-open':'is-closed');el.querySelector('.os-txt').textContent=x}}
+up();setInterval(up,60000)})();</script>
 </body>
 </html>

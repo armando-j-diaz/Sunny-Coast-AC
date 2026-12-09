@@ -155,7 +155,7 @@
           <span class="nav-phone-icon" aria-hidden="true"></span>
           (786) 822-6861
         </a>
-        <a class="btn btn-outline-light header-text-btn" href="/book/#book-form">Schedule Now</a>
+        <a class="btn btn-outline-light header-text-btn" href="https://book.housecallpro.com/book/Sunny-Coast-AC/7ded0123547b443a8700ed0e6487db37?v2=true" data-book-online target="_blank" rel="noopener">Schedule online</a>
       </div>
       <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-drawer" aria-label="Open menu">
         <span class="nav-toggle-bars" aria-hidden="true"></span>
@@ -183,6 +183,23 @@
 
         <h1 id="page-h1" class="display">AC service across Miami-Dade and Broward</h1>
         <p class="lede">Our team has finished 12,000+ AC jobs across South Florida since 2020. Pick your city to see our work there.</p>
+        <div class="os-wrap"><p class="open-status" data-open-status data-lang="en" aria-live="polite"><span class="os-dot" aria-hidden="true"></span><span class="os-txt">Mon–Fri 7 AM–9 PM · Sat 7 AM–7 PM</span></p><div class="os-closed" data-closed-cta hidden><p class="os-closed-t">Text us or schedule online. We’ll get back to you when we open.</p><div class="os-closed-b"><a class="btn os-btn" href="sms:+17868226861"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8l-4 4V6a2 2 0 0 1 2-2zm3 6v2h2v-2H7zm4 0v2h2v-2h-2zm4 0v2h2v-2h-2z"/></svg>Text us</a><a class="btn os-btn" href="https://book.housecallpro.com/book/Sunny-Coast-AC/7ded0123547b443a8700ed0e6487db37?v2=true" data-book-online target="_blank" rel="noopener">Schedule online</a></div></div></div><script>(function(){var el=document.querySelector('[data-open-status]');if(!window.Intl)return;var es=el?el.getAttribute('data-lang')==='es':(document.documentElement.lang||'').indexOf('es')===0;
+var H={Mon:[7,21],Tue:[7,21],Wed:[7,21],Thu:[7,21],Fri:[7,21],Sat:[7,19],Sun:null},D=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+var EN={Sun:'Sunday',Mon:'Monday',Tue:'Tuesday',Wed:'Wednesday',Thu:'Thursday',Fri:'Friday',Sat:'Saturday'},ES={Sun:'el domingo',Mon:'el lunes',Tue:'el martes',Wed:'el miércoles',Thu:'el jueves',Fri:'el viernes',Sat:'el sábado'};
+var HN=es?{'12-24':'Nochebuena','12-25':'Navidad','12-31':'Fin de Año'}:{'12-24':'Christmas Eve','12-25':'Christmas Day','12-31':'New Year’s Eve'};
+function hol(M,d,w){return HN[M+'-'+d]||((M===11&&w===4&&d>=22&&d<=28)?(es?'Acción de Gracias':'Thanksgiving'):null)}
+function fm(h){return (h%12||12)+(h<12?' AM':' PM')}
+function up(){var o={};try{new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',hourCycle:'h23',timeZoneName:'short'}).formatToParts(new Date()).forEach(function(p){o[p.type]=p.value})}catch(e){return}
+var y=+o.year,mo=+o.month,da=+o.day,t=(+o.hour%24)+(+o.minute)/60,z=o.timeZoneName||'ET';
+function day(k){var x=new Date(Date.UTC(y,mo-1,da+k)),w=x.getUTCDay(),n=hol(x.getUTCMonth()+1,x.getUTCDate(),w);return {wd:D[w],hol:n,hrs:n?null:H[D[w]]}}
+var td=day(0),r=td.hrs,open=!!(r&&t>=r[0]&&t<r[1]),x;
+if(open){x=es?'Abierto ahora · hasta las '+fm(r[1])+' '+z:'Open now · until '+fm(r[1])+' '+z}
+else{var k=0,nx=td;if(!(r&&t<r[0])){for(k=1;k<15;k++){nx=day(k);if(nx.hrs)break}}
+var w=k===0?(es?'hoy':'today'):k===1?(es?'mañana':'tomorrow'):(es?ES[nx.wd]:EN[nx.wd]);
+var c=td.hol?(es?'Cerrado por '+td.hol:'Closed for '+td.hol):(es?'Cerrado':'Closed');
+x=es?c+' · abrimos '+w+' a las '+fm(nx.hrs[0])+' '+z:c+' · opens '+w+' at '+fm(nx.hrs[0])+' '+z}
+var cc=document.querySelector('[data-closed-cta]');if(cc)cc.hidden=open;document.documentElement.classList.toggle('sc-closed',!open);if(el){el.className='open-status '+(open?'is-open':'is-closed');el.querySelector('.os-txt').textContent=x}}
+up();setInterval(up,60000)})();</script>
       </div>
     </section>
     <section class="section bg-w" aria-label="Cities">
@@ -204,7 +221,7 @@
               <li>You see what we found</li>
               <li>Flat price in writing before any work</li>
               <li>You only pay for the work you approve</li>
-              <li>Covered by our 1-Year Repair Warranty</li>
+              <li>Covered by our 1-Year Limited Repair Warranty (our labor on the parts we install)</li>
             </ul>
             <div class="path-actions">
               <a class="btn btn-primary" data-tel href="tel:+17868226861">Call for a repair visit</a>
@@ -218,7 +235,7 @@
               <li>Options and prices in writing</li>
               <li>Sized for your home, not guessed</li>
               <li>No obligation</li>
-              <li>1-Year Labor + System Workmanship Warranty</li>
+              <li>2-Year Full Labor + System Workmanship Warranty</li>
             </ul>
             <div class="path-actions">
               <a class="btn btn-primary" data-tel href="tel:+17868226861">Call for a free estimate</a>
@@ -226,7 +243,6 @@
             </div>
           </article>
         </div>
-        <p class="callback-line">Rather we call you? <a href="/book/#book-form">Request a call back</a></p>
       </div>
     </section>
     <section class="section team-wrap bg-w" aria-labelledby="team-heading">
@@ -256,7 +272,6 @@
           <a class="btn btn-outline btn-lg" data-sms href="sms:+17868226861">Text us</a>
         </div>
         <p class="risk-line">Free repair estimate. You only pay for the work you approve.</p>
-        <p class="callback-line">Rather we call you? <a href="/book/#book-form">Request a call back</a></p>
       </div>
     </section>
   </main>
@@ -279,7 +294,7 @@
           <li><a href="/our-work/">Gallery</a></li>
           <li><a href="/reviews/">Reviews</a></li>
           <li><a href="/about/#contact">Contact</a></li>
-          <li><a href="/book/#book-form">Request a Call Back</a></li>
+          <li><a href="https://book.housecallpro.com/book/Sunny-Coast-AC/7ded0123547b443a8700ed0e6487db37?v2=true" data-book-online target="_blank" rel="noopener">Schedule online</a></li>
           <li><a href="/warranty/">Warranty</a></li>
           <li><a href="/legal/">Privacy &amp; Terms</a></li>
         </ul>
@@ -306,8 +321,8 @@
     </div>
   </footer>
   <div class="mobile-cta" role="region" aria-label="Quick contact">
-    <a class="btn btn-primary" data-tel href="tel:+17868226861">Call</a>
-    <a class="btn btn-outline" data-sms href="sms:+17868226861">Text</a>
+    <a class="btn btn-primary mc-call" data-tel href="tel:+17868226861">Call</a><a class="btn btn-primary mc-text" href="sms:+17868226861">Text us</a>
+    <a class="btn btn-outline" href="https://book.housecallpro.com/book/Sunny-Coast-AC/7ded0123547b443a8700ed0e6487db37?v2=true" data-book-online target="_blank" rel="noopener">Schedule online</a>
   </div>
   <script src="/main.js?v=a418abba" defer></script>
 </body>
