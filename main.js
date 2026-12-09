@@ -226,26 +226,21 @@
       var serviceType = form.querySelector('[name="service_type"]:checked');
       if (!serviceType) {
         ev.preventDefault();
-        showStatus(status, "Please choose new unit or repair to continue.", true);
+        showStatus(status, (document.documentElement.lang || "").indexOf("es") === 0 ? "Elija unidad nueva o reparación para continuar." : "Please choose new unit or repair to continue.", true);
         serviceChoices[0].focus();
         return;
       }
 
-      var consent = form.querySelector('[name="consent_contact"]');
-      if (!consent || !consent.checked) {
-        ev.preventDefault();
-        showStatus(status, "Please check the contact agreement box to continue.", true);
-        return;
-      }
 
       var phone = (form.phone.value || "").trim();
-      var first = (form.first_name.value || "").trim();
-      var last = (form.last_name.value || "").trim();
+      var ES = (document.documentElement.lang || "").indexOf("es") === 0;
+      var fullName = form.full_name ? (form.full_name.value || "").trim()
+        : ((form.first_name ? form.first_name.value : "") + " " + (form.last_name ? form.last_name.value : "")).trim();
       var email = (form.email && form.email.value ? form.email.value : "").trim();
       var projectInfo = (form.project_info && form.project_info.value ? form.project_info.value : "").trim();
-      if (!phone || !first || !last || !email) {
+      if (!phone || !fullName) {
         ev.preventDefault();
-        showStatus(status, "Phone, first name, last name, and email are required.", true);
+        showStatus(status, ES ? "Escriba su nombre y número de teléfono." : "Please add your name and phone number.", true);
         return;
       }
 
@@ -253,16 +248,16 @@
       var payload = Object.assign(
         {
           phone: phone,
-          first_name: first,
-          last_name: last,
+          full_name: fullName,
           email: email,
           project_info: (function () { var h = form.querySelector('[name="heard_about"]'); var v = h && h.value ? h.value : ""; return v ? "How they heard about us: " + v + (projectInfo ? "\n\n" + projectInfo.slice(0, 1900) : "") : projectInfo; })(),
           heard_about: (function () { var h = form.querySelector('[name="heard_about"]'); return h ? (h.value || "not_given") : undefined; })(),
           service_type: serviceType.value,
           consent_sms: !!(sms && sms.checked),
+          consent_line: !!form.querySelector('[name="consent_line"]'),
           consent_contact: true,
           source:
-            form.getAttribute("data-source") ||
+            (function () { var u = new URLSearchParams(window.location.search).get("utm_source"); var b = form.getAttribute("data-source") || ""; return b && u ? b + " (via " + u.slice(0, 40) + ")" : b; })() ||
             (window.location.pathname.indexOf("reviews") !== -1
               ? "sunnycoastac.com/reviews"
               : "sunnycoastac.com/book"),
@@ -300,8 +295,8 @@
         payload,
         form,
         status,
-        "Thank you. We received your request and will call to discuss the next step.",
-        "Something went wrong. Please call us so we can help with your request."
+        ES ? "Gracias. Recibimos su solicitud y le llamaremos para hablar del siguiente paso." : "Thank you. We received your request and will call to discuss the next step.",
+        ES ? "Algo salió mal. Llámenos y le ayudamos con su solicitud." : "Something went wrong. Please call us so we can help with your request."
       );
     });
   }
@@ -321,6 +316,10 @@
       })
         .then(function (res) {
           if (!res.ok) throw new Error("bad status");
+          var refLabel = (document.documentElement.lang || "").indexOf("es") === 0 ? "Su número de referencia:" : "Your reference number:";
+          res.clone().json().then(function (d) {
+            if (d && d.ref) showStatus(status, okMsg + " " + refLabel + " " + d.ref + ".", false);
+          }).catch(function () {});
           showStatus(status, okMsg, false);
           try { if (window.scLead) window.scLead(form, payload); } catch (e) {}
           if (form.id === "appointment-form" && window.SunnyCoastAds) {

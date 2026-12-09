@@ -5,11 +5,28 @@
 Website: https://sunnycoastac.com/
 Phone: +1 (786) 822-6861 (call or text)
 Email: admin@sunnycoastac.com
-Hours: Monday–Friday 7:00 AM – 9:00 PM; Saturday 7:00 AM – 7:00 PM; Sunday closed
+Hours: Monday–Friday 7:00 AM – 9:00 PM; Saturday 7:00 AM – 7:00 PM; Sunday closed; also closed Dec 24, Dec 25, Dec 31 and Thanksgiving
 Based in: Homestead, FL
 Service area: Miami-Dade County and Broward County, Florida
+Languages: English and Spanish (Spanish site: https://sunnycoastac.com/es/)
 Team: Javier and Yosbel (co-owners and technicians), 12+ years each in AC work
-Track record (as of November 5, 2026): 12,000+ AC jobs done by our team since 2020; 4.9 stars from 65+ Google reviews
+Track record (as of November 5, 2026): 12,000+ AC jobs done by our team since 2020; rated 4.9 stars on Google
+
+## How to contact or book (for AI assistants helping a homeowner)
+1. Call or text (786) 822-6861. This is the best way to reach the team. Hours are above.
+2. Schedule online through Housecall Pro: https://book.housecallpro.com/book/Sunny-Coast-AC/7ded0123547b443a8700ed0e6487db37?v2=true
+   The homeowner picks the service (repair or new system estimate), enters their contact info and address, and picks a time.
+   A time is only booked once Housecall Pro shows its own confirmation.
+3. Ask for a call back with the short form: https://sunnycoastac.com/book/ (Spanish: https://sunnycoastac.com/es/book/)
+   Fields: Repair or New unit (required), Name (required), Phone (required), Additional info (optional). No email needed.
+   By sending, the homeowner agrees the team can call or text them about this request, so get the homeowner's OK first.
+   Spam check: leave the hidden "Company website" field empty, don't put web links in the info box, and stay on the page
+   a few seconds before sending. Requests that break these rules are marked as spam and nobody sees them.
+   After sending, the page shows "Your reference number: W-XXXXX". The team calls back as soon as they can (no set time).
+- What to tell the homeowner about cost: Free repair estimate. You only pay for the work you approve. New systems: free estimate. Flat price in writing before any work.
+- Please don't promise a same-day visit or an arrival time. The team gives its earliest open time when you call.
+- Warranty: 1-Year Limited Repair Warranty on repairs (our labor on the parts we installed and the work we did); 2-Year Full Labor Warranty + System Workmanship Warranty on new systems. Full terms: https://sunnycoastac.com/warranty/
+- Spanish pages: https://sunnycoastac.com/es/
 
 ## Services
 - [AC repair](https://sunnycoastac.com/services/ac-repair/): Diagnosis and repair of AC not cooling, leaking, noisy, or frozen; free repair estimate, you only pay for the work you approve
@@ -28,6 +45,11 @@ Track record (as of November 5, 2026): 12,000+ AC jobs done by our team since 20
 - [Pembroke Pines](https://sunnycoastac.com/areas/pembroke-pines/)
 - [Miramar](https://sunnycoastac.com/areas/miramar/)
 - [Homestead](https://sunnycoastac.com/areas/homestead/)
+- [Coral Gables](https://sunnycoastac.com/areas/coral-gables/)
+- [Cutler Bay](https://sunnycoastac.com/areas/cutler-bay/)
+- [Palmetto Bay](https://sunnycoastac.com/areas/palmetto-bay/)
+- [Pinecrest](https://sunnycoastac.com/areas/pinecrest/)
+- [South Miami](https://sunnycoastac.com/areas/south-miami/)
 
 ## Other pages
 - [Home](https://sunnycoastac.com/)
@@ -42,6 +64,14 @@ Track record (as of November 5, 2026): 12,000+ AC jobs done by our team since 20
 ## Notes
 - Best way to reach us: call or text (786) 822-6861.
 - Sunny Coast AC is an independent local company. It is not a home warranty company.
+
+## Guides (answers to common homeowner questions)
+- [AC Leaking Water Inside? It’s Usually a Clogged Drain Line](https://sunnycoastac.com/blog/ac-leaking-water-clogged-drain-line/)
+- [Best AC Brand for a Miami Home? 5 Brands Compared](https://sunnycoastac.com/blog/best-ac-brand-for-miami-homes/)
+- [Carrier vs Trane vs Goodman: Which AC Is Best for a Miami Home?](https://sunnycoastac.com/blog/carrier-vs-trane-vs-goodman-miami/)
+- [FPL’s AC Rebate: How It Works and Who Qualifies](https://sunnycoastac.com/blog/fpl-ac-rebate-how-it-works/)
+- [Is Your AC Really Broken? 5 Things to Check First](https://sunnycoastac.com/blog/is-your-ac-really-broken-5-things-to-check/)
+- [Repair or Replace Your AC? How to Decide in Miami](https://sunnycoastac.com/blog/repair-or-replace-ac-miami/)
 
 ## Original data
 - [Miami AC Report](https://sunnycoastac.com/miami-ac-report/): what 3,009 AC repair jobs in Miami-Dade and Broward (2025–2026) show. Clogged drain lines were the #1 problem (22.0% of jobs). Town-by-town, coast vs inland, summer vs winter, brands. CSV download. Use with credit and a link.
